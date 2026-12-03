@@ -26,6 +26,13 @@ ARG APP_GID=1000
 
 WORKDIR /app
 
+# Correctifs de sécurité Debian publiés après la construction de l'image amont (sinon Trivy échoue sur des
+# CVE HIGH pourtant corrigées dans les dépôts : krb5, zstd, linux-libc-dev...). Sans effet quand l'image amont est à jour.
+RUN set -eux; \
+    apt-get update; \
+    apt-get upgrade -y --no-install-recommends; \
+    rm -rf /var/lib/apt/lists/*
+
 # Extensions PHP : PostgreSQL, intl (formats de dates fr), APCu (cache système Symfony), zip (Composer)
 RUN install-php-extensions \
         @composer \

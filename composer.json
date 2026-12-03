@@ -10,7 +10,7 @@
         "doctrine/doctrine-bundle": "^3.4.2",
         "doctrine/doctrine-migrations-bundle": "^4.0",
         "doctrine/orm": "^3.7",
-        "easycorp/easyadmin-bundle": "^5.10.2",
+        "easycorp/easyadmin-bundle": "^5.10.4",
         "league/oauth2-server-bundle": "^2.0",
         "scheb/2fa-bundle": "^8.6",
         "scheb/2fa-email": "^8.6",
