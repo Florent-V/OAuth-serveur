@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: docker
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
       timezone: Europe/Paris
     open-pull-requests-limit: 3
     cooldown:
@@ -22,7 +22,7 @@ updates:
   - package-ecosystem: docker-compose
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
       timezone: Europe/Paris
     open-pull-requests-limit: 3
     cooldown:
