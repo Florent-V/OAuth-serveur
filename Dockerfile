@@ -13,7 +13,7 @@
 
 # Version épinglée (FrankenPHP 1.14.0, PHP 8.4.28, Debian trixie) : les mises à jour, notamment de
 # sécurité, arrivent via les PR Dependabot (tag littéral + digest, sinon Dependabot ne le détecte pas).
-FROM dunglas/frankenphp:1.14.0-php8.4.28-trixie@sha256:61ea4bb945e3a85826e28df012cbcea3ef7f0d73c993f6c700b872e99c0f9f4b AS frankenphp_upstream
+FROM dunglas/frankenphp:1.14.1-php8.4.28-trixie@sha256:055ee96d7d3dc72e7017bdb0e538bb8f979420e166343528b11af6c53183dd2f AS frankenphp_upstream
 
 # ---------------------------------------------------------------------------
 # Base commune : extensions, utilisateur, configuration
